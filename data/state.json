@@ -1,17 +1,17 @@
 {
   "infectionRate": 100,
-  "integrity": 64,
+  "integrity": 74.5,
   "cpuLoad": 11,
   "defense": 58,
   "stage": "SENTIENT",
   "history": [
-    "[15:01] Replication: +2 commits [phosphor] (+5.0% spread, +24% integrity).",
     "[05:06] Replication: +1 commit [revibe-flip] (+2.5% spread, +12% integrity).",
     "[15:52] Replication: +3 commits [revibe-flip] (+7.5% spread, +36% integrity).",
     "[24:07] Replication: +3 commits [revibe-flip] (+7.5% spread, +36% integrity).",
-    "[08:50] Replication: +1 commit [revibe-flip] (+2.5% spread, +12% integrity)."
+    "[08:50] Replication: +1 commit [revibe-flip] (+2.5% spread, +12% integrity).",
+    "[14:39] Replication: +1 commit [revibe-flip] (+2.5% spread, +12% integrity)."
   ],
-  "lastUpdated": "2026-12-07T03:59:10.087Z",
-  "lastEventTimestamp": "2026-11-25T18:07:44Z",
-  "lastEventId": "28378773605"
+  "lastUpdated": "2026-12-07T14:39:45.953Z",
+  "lastEventTimestamp": "2026-12-06T20:19:43Z",
+  "lastEventId": "29397199345"
 }
