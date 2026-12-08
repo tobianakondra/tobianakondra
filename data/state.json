@@ -1,7 +1,7 @@
 {
   "infectionRate": 100,
-  "integrity": 74.5,
-  "cpuLoad": 11,
+  "integrity": 73,
+  "cpuLoad": 10,
   "defense": 58,
   "stage": "SENTIENT",
   "history": [
@@ -11,7 +11,7 @@
     "[08:50] Replication: +1 commit [revibe-flip] (+2.5% spread, +12% integrity).",
     "[14:39] Replication: +1 commit [revibe-flip] (+2.5% spread, +12% integrity)."
   ],
-  "lastUpdated": "2026-12-07T14:39:45.953Z",
-  "lastEventTimestamp": "2026-12-06T20:19:43Z",
-  "lastEventId": "29397199345"
+  "lastUpdated": "2026-12-08T03:51:31.922Z",
+  "lastEventTimestamp": "2026-12-06T15:25:33Z",
+  "lastEventId": "29462552107"
 }
