@@ -1,7 +1,7 @@
 {
   "infectionRate": 100,
-  "integrity": 82,
-  "cpuLoad": 17,
+  "integrity": 80.5,
+  "cpuLoad": 13,
   "defense": 58,
   "stage": "SENTIENT",
   "history": [
@@ -11,7 +11,7 @@
     "[11:56] Replication: +1 commit [glyph-rice] (+2.5% spread, +12% integrity).",
     "[03:44] Replication: +1 commit [NovaShell] (+2.5% spread, +12% integrity)."
   ],
-  "lastUpdated": "2026-12-26T00:47:01.762Z",
+  "lastUpdated": "2026-12-26T06:49:31.038Z",
   "lastEventTimestamp": "2026-12-22T18:23:58Z",
   "lastEventId": "31002750243"
 }
