@@ -1,7 +1,7 @@
 {
   "infectionRate": 100,
-  "integrity": 38.5,
-  "cpuLoad": 16,
+  "integrity": 37,
+  "cpuLoad": 13,
   "defense": 58,
   "stage": "SENTIENT",
   "history": [
@@ -11,7 +11,7 @@
     "[03:44] Replication: +1 commit [NovaShell] (+2.5% spread, +12% integrity).",
     "[10:56] WARNING: Core integrity under 40%."
   ],
-  "lastUpdated": "2027-01-02T10:56:07.136Z",
+  "lastUpdated": "2027-01-02T17:12:11.452Z",
   "lastEventTimestamp": "2026-12-22T18:23:58Z",
   "lastEventId": "31002750243"
 }
